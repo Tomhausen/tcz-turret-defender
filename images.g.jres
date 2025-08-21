@@ -1,0 +1,22 @@
+{
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACIAAAAAAAAAIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pip"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAADdAAAAANC9u7sAAAAA0Lu7u727u727u7vdu7u73du7u7u9+7u7u7u7u/v//7vbu7vd+///u9u7u929+7u7u7u7u7u7u93bu7u7vbu7vbu7u90AAAAA0Lu7uwAAAADQvbu7AAAAAAAAAN0AAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "turret"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAMAMAAAAAAAA3M0AAAAAwMzM3QwAAMDc3d3dDAAArKrd3d3MAMCqqt3dvbsArKqqqt2tqgCsqqqqu62qwKr/qqq63dvAqvKqqqrMzMCqqrqqrMy8wKqqGqPLzLwArKq6o7vMvACsqrqjvAzMAMCqyrrADAAAAMzMDAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "enemy"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
